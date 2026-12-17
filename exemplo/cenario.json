@@ -1,0 +1,8 @@
+{
+  "price": 120,
+  "units": 800,
+  "discountPct": 10,
+  "commissionPct": 8,
+  "unitCost": 55,
+  "fixedCost": 9000
+}
